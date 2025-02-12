@@ -1,0 +1,122 @@
+
+body {
+    font-family: 'Montserrat', sans-serif !important;
+  }
+
+.hero-main{
+    background-image: url(../img/banner-main.jpg);
+    background-repeat: no-repeat !important;
+    background-size: cover;
+    height: 600px;
+}
+
+.mask{
+    background-color: rgba(255, 255, 255, 0.6);
+    height: 600px;
+}
+
+.hero-title-shadow{
+    text-shadow:
+    1px 1px 2px black,
+    0 0 0.1em rgb(0, 0, 0),
+    0 0 0.1em rgb(0, 0, 0);
+}
+
+.banner-text {
+    text-align: justify;
+}
+
+.banner-main {
+    background-image: url(../img/banner-main.jpg);
+    background-repeat: no-repeat !important;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.mask-banner {  
+    padding: 30px;
+    height: 600px;
+    border-radius: 10px;
+}
+
+@media (max-width: 320px) {
+    .mask-banner {
+        height: 1150px;
+        padding: 20px;
+    }
+}
+
+@media (min-width: 321px) and (max-width: 389px) {
+    .mask-banner {
+        height: 1100px;
+    }
+}
+
+@media (min-width: 389px) and (max-width: 767px) {
+    .mask-banner {
+        height: 1000px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 992px) {
+    .mask-banner {
+        height: 800px;
+    }
+}
+
+.custom-tabs {
+    background-color: #2D7D84; /* Color similar al de la imagen */
+    border-radius: 5px 5px 0 0;
+}
+
+.custom-tabs .nav-link {
+    color: white;
+}
+
+.custom-tabs .nav-link.active {
+    background-color: white;
+    color: black;
+    border-bottom: 2px solid white;
+}
+
+.tab-container {
+    border: 1px solid #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.tab-content {
+    background-color: white;
+    padding: 15px;
+}
+
+.item-link:hover{
+    background-color: #ffffff;
+    border-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+.carousel-indicators {
+    justify-content: center !important;
+}
+
+.border-lodging {
+    border-bottom: 3px solid #000000; /* Color naranja personalizado */
+    width: 70%;
+}
+
+:root .fs-5, body .fs-5, div .fs-5, p.fs-5{
+    font-size: 1rem !important;
+}
+
+@media (max-width: 320px) {
+    :root .fs-5, body .fs-5, div .fs-5, p.fs-5{
+        font-size: 0.95rem !important;
+    }
+
+    :root .display-4, body .display-4, div .display-4, p.display-4{
+        font-size: calc(1.3rem + 2.7vw);
+    }
+}
